@@ -29,6 +29,10 @@ Windows può mostrare "PC protetto", perché il programma non ha una firma digit
 prosegue con *Ulteriori informazioni › Esegui comunque*. Ogni file scaricato viene confrontato con
 la sua impronta SHA-256 prima di essere installato.
 
+Alcuni antivirus, come Norton, provano prima ogni programma nuovo in un ambiente isolato: la
+finestra può chiudersi e ricomparire dopo un minuto o due. Basta premere di nuovo **Installa**. Se
+invece lo bloccano, va consentito nelle loro impostazioni.
+
 **Requisiti**: Windows 11, oppure Windows 10 versione 2004 o successiva, a 64 bit.
 
 ## Aggiornamenti
