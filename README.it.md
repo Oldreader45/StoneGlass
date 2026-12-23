@@ -35,7 +35,7 @@ la sua impronta SHA-256 prima di essere installato.
 Alcuni antivirus, come Norton, provano prima ogni programma nuovo in un ambiente isolato: la
 finestra può chiudersi e ricomparire dopo un minuto o due. Basta premere di nuovo **Installa**. Se
 invece lo bloccano, StoneGlass torna alla versione che avevi, o lascia la barra di Windows com'era. Per
-installarla va consentita nelle impostazioni dell'antivirus (la sua unica cartella è
+installarla va consentita nelle impostazioni dell'antivirus (il programma si trova in
 `%LOCALAPPDATA%\Programs\StoneGlass`), poi va **riavviato il PC** e riaperto il programma di
 installazione: alcuni antivirus continuano a bloccare un file fino al riavvio.
 
