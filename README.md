@@ -35,7 +35,7 @@ SHA-256 fingerprint before it is installed.
 Some antivirus programs, such as Norton, first try every new program in an isolated environment: the
 window may close and come back after a minute or two. Just press **Install** again. If they block it,
 StoneGlass goes back to the version you had, or leaves the Windows taskbar as it was. To install it,
-allow it in the antivirus settings (its only folder is `%LOCALAPPDATA%\Programs\StoneGlass`), then
+allow it in the antivirus settings (the program is in `%LOCALAPPDATA%\Programs\StoneGlass`), then
 **restart your PC** and open the installer again: some antivirus programs keep blocking a file until
 the next restart.
 
