@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="1024" height="1024">
+  <!-- StoneGlass: i tre sassi di StoneStack in vetro. Posizioni e proporzioni sono quelle originali. -->
+  <defs>
+  <linearGradient id="sg-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b3f74"/><stop offset=".5" stop-color="#151d3b"/><stop offset="1" stop-color="#0a1026"/></linearGradient>
+  <radialGradient id="sg-glow" cx=".5" cy=".62" r=".5"><stop offset="0" stop-color="#4fb4ff" stop-opacity=".38"/><stop offset="1" stop-color="#4fb4ff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sg-shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="sg-edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".22"/></linearGradient>
+  <linearGradient id="sg-a" x1=".3" y1="0" x2=".62" y2="1"><stop offset="0" stop-color="#a5e4ff"/><stop offset=".42" stop-color="#41b2fa"/><stop offset="1" stop-color="#1a63cf"/></linearGradient>
+  <radialGradient id="sg-al"><stop offset="0" stop-color="#a5e4ff" stop-opacity=".85"/><stop offset="1" stop-color="#a5e4ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sg-as"><stop offset="0" stop-color="#0b3a8c" stop-opacity=".78"/><stop offset=".55" stop-color="#0b3a8c" stop-opacity=".42"/><stop offset="1" stop-color="#0b3a8c" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sg-b" x1=".3" y1="0" x2=".62" y2="1"><stop offset="0" stop-color="#c4ffd6"/><stop offset=".42" stop-color="#5fe391"/><stop offset="1" stop-color="#179a72"/></linearGradient>
+  <radialGradient id="sg-bl"><stop offset="0" stop-color="#c4ffd6" stop-opacity=".85"/><stop offset="1" stop-color="#c4ffd6" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sg-bs"><stop offset="0" stop-color="#0a5f4c" stop-opacity=".78"/><stop offset=".55" stop-color="#0a5f4c" stop-opacity=".42"/><stop offset="1" stop-color="#0a5f4c" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sg-c" x1=".3" y1="0" x2=".62" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".42" stop-color="#dce7fa"/><stop offset="1" stop-color="#8ea8d8"/></linearGradient>
+  <radialGradient id="sg-cl"><stop offset="0" stop-color="#ffffff" stop-opacity=".85"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sg-lip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".45" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient>
+  <linearGradient id="sg-gloss" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".28" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#sg-bg)"/>
+  <rect width="64" height="64" rx="14" fill="url(#sg-glow)"/>
+  <rect width="64" height="64" rx="14" fill="url(#sg-shine)"/>
+  <rect x=".3" y=".3" width="63.4" height="63.4" rx="13.7" fill="none" stroke="url(#sg-edge)" stroke-width=".6"/>
+  <ellipse cx="32" cy="47" rx="20" ry="7.5" fill="url(#sg-a)"/>
+  <ellipse cx="35.20" cy="50.90" rx="13.20" ry="3.00" fill="url(#sg-al)"/>
+  <ellipse cx="31" cy="42.05" rx="13.80" ry="2.55" fill="url(#sg-as)"/>
+  <path d="M16.00 45.08A16.80 6.30 0 0 1 30.00 40.74" fill="none" stroke="url(#sg-gloss)" stroke-width="0.9" stroke-linecap="round"/>
+  <ellipse cx="32" cy="47" rx="19.75" ry="7.25" fill="none" stroke="#0b3a8c" stroke-opacity=".35" stroke-width=".5"/>
+  <ellipse cx="32" cy="47" rx="19.45" ry="6.95" fill="none" stroke="url(#sg-lip)" stroke-width=".5"/>
+  <ellipse cx="31" cy="34" rx="15" ry="6.5" fill="url(#sg-b)"/>
+  <ellipse cx="33.40" cy="37.38" rx="9.90" ry="2.60" fill="url(#sg-bl)"/>
+  <ellipse cx="33" cy="29.71" rx="9.20" ry="2.21" fill="url(#sg-bs)"/>
+  <path d="M19.00 32.34A12.60 5.46 0 0 1 29.50 28.58" fill="none" stroke="url(#sg-gloss)" stroke-width="0.9" stroke-linecap="round"/>
+  <ellipse cx="31" cy="34" rx="14.75" ry="6.25" fill="none" stroke="#0a5f4c" stroke-opacity=".35" stroke-width=".5"/>
+  <ellipse cx="31" cy="34" rx="14.45" ry="5.95" fill="none" stroke="url(#sg-lip)" stroke-width=".5"/>
+  <ellipse cx="33" cy="22.5" rx="10" ry="5" fill="url(#sg-c)"/>
+  <ellipse cx="34.60" cy="25.10" rx="6.60" ry="2.00" fill="url(#sg-cl)"/>
+  <path d="M25.00 21.22A8.40 4.20 0 0 1 35.50 18.49" fill="none" stroke="url(#sg-gloss)" stroke-width="0.9" stroke-linecap="round"/>
+  <ellipse cx="33" cy="22.5" rx="9.75" ry="4.75" fill="none" stroke="#5f79b0" stroke-opacity=".35" stroke-width=".5"/>
+  <ellipse cx="33" cy="22.5" rx="9.45" ry="4.45" fill="none" stroke="url(#sg-lip)" stroke-width=".5"/>
+</svg>
